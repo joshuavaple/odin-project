@@ -1,0 +1,30 @@
+/* Use class only */
+/* .container .text {
+    color: red;
+    background-color: yellow;
+    font-size: 20px;
+    text-align: center;
+} */
+
+/* Use type only */
+/* div p {
+    color: red;
+    background-color: yellow;
+    font-size: 20px;
+    text-align: center;  
+} */
+
+/* Use type and class */
+/* div .text {
+    color: red;
+    background-color: yellow;
+    font-size: 20px;
+    text-align: center;    
+} */
+
+.container p {
+    color: red;
+    background-color: yellow;
+    font-size: 20px;
+    text-align: center;    
+}
